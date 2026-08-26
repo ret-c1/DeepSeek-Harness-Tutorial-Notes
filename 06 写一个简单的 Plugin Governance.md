@@ -14,15 +14,14 @@ Plugin Governance 本质上是 **给 Plugin / Tool 加一层统一治理规则**
 
 ### 一张图看懂
 
-![[插件治理工作流架构图.png]]
+![插件治理工作流架构图](<images/插件治理工作流架构图.png>)
 
 
 ### 示例
 
-![[Pasted image 20260825172233.png]]
+![Pasted image 20260825172233](<images/Pasted image 20260825172233.png>)
 
 
 ### web ui
 
-![[Pasted image 20260825172304.png]]
-
+![Pasted image 20260825172304](<images/Pasted image 20260825172304.png>)

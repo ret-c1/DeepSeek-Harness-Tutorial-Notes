@@ -5,16 +5,16 @@ Sandbox 可以理解为 **Tool 执行危险动作时的一层安全保险**。�
 
 ### 一张图看懂
 
-![[沙箱治理与代理架构信息图.png]]
+![沙箱治理与代理架构信息图](<images/沙箱治理与代理架构信息图.png>)
 
 ### 示例
 
-![[Pasted image 20260825171535.png]]
+![Pasted image 20260825171535](<images/Pasted image 20260825171535.png>)
 
 
 ### web ui
 
-![[Pasted image 20260825171617.png]]
+![Pasted image 20260825171617](<images/Pasted image 20260825171617.png>)
 
 
 

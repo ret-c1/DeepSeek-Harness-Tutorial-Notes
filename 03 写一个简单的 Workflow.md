@@ -9,15 +9,14 @@
 
 ### 一张图看懂
 
-![[Workflow 任务流程编排示意图.png]]
+![Workflow 任务流程编排示意图](<images/Workflow 任务流程编排示意图.png>)
 
 
 ### 示例
 
-![[Pasted image 20260825170324.png]]
+![Pasted image 20260825170324](<images/Pasted image 20260825170324.png>)
 
 ### web ui
 
-![[Pasted image 20260825170338.png]]
-
+![Pasted image 20260825170338](<images/Pasted image 20260825170338.png>)
 

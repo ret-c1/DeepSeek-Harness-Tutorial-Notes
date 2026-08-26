@@ -7,14 +7,13 @@ Memory 是 Agent 的长期上下文机制，让它在新会话或后续任务中
 
 ### 一张图看懂
 
-![[AI智能体记忆架构流程图.png]]
+![AI智能体记忆架构流程图](<images/AI智能体记忆架构流程图.png>)
 
 ### 示例
 
-![[Pasted image 20260825170823.png]]
+![Pasted image 20260825170823](<images/Pasted image 20260825170823.png>)
 
 ### web ui
 
-![[Pasted image 20260825170859.png]]
-
+![Pasted image 20260825170859](<images/Pasted image 20260825170859.png>)
 

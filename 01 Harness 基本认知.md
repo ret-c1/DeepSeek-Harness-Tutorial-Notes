@@ -1,11 +1,11 @@
 
 ### 业务架构图
 
-![[Pasted image 20260820141455.png]]
+![Pasted image 20260820141455](<images/Pasted image 20260820141455.png>)
 ### 技术架构图
 
 
-![[Harness 多层智能架构图.png]]
+![Harness 多层智能架构图](<images/Harness 多层智能架构图.png>)
 
 
 > **Harness 自己负责“Agent 怎么运行”，开发者主要负责“Agent 能做什么业务”。**

@@ -35,7 +35,7 @@ Prompt → LLM → Tool → LLM → Tool → Result
 > **Observability = 看长期运行好不好。**
 
 
-![[Pasted image 20260825154924.png]]
+![Pasted image 20260825154924](<images/Pasted image 20260825154924.png>)
 
 
 ### 对接日志平台

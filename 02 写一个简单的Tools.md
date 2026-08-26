@@ -9,14 +9,13 @@
 
 ### 一张图看懂
 
-![[AI Tool 架构与调用流程图.png]]
+![AI Tool 架构与调用流程图](<images/AI Tool 架构与调用流程图.png>)
 ### 示例
 
-![[Pasted image 20260825165541.png]]
+![Pasted image 20260825165541](<images/Pasted image 20260825165541.png>)
 
 ### web ui
 
-![[Pasted image 20260825165703.png]]
-
+![Pasted image 20260825165703](<images/Pasted image 20260825165703.png>)
 
 
